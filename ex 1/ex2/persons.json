@@ -1,0 +1,22 @@
+[
+  {
+    "name": "David Cohen",
+    "address": {
+      "city": "Jerusalem",
+      "street": {
+        "name": "Hillel",
+        "number": "12"
+      }
+    }
+  },
+  {
+    "name": "Ayala Levi",
+    "address": {
+      "city": "Tel Aviv",
+      "street": {
+        "name": "Herzl",
+        "number": "45"
+      }
+    }
+  }
+]
